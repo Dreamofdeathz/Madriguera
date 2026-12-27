@@ -8,6 +8,8 @@ A private, cozy new tab for Chromium-based browsers, in the spirit of Arch Linux
 
 by **@dreamofdeathz**
 
+https://github.com/user-attachments/assets/6e3ad071-9c77-40fe-9563-4a97831e56f6
+
 ![Madriguera with a lavender accent over a city at night](docs/screenshot.jpg)
 
 ## Features
