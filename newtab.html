@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- Madriguera, by @dreamofdeathz -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<title>Nueva pestaña</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div id="wall" aria-hidden="true"></div>
+<main id="desk">
+  <div class="col side">
+    <section class="tile" id="clock" aria-label="Reloj"><time><span id="hh"></span><span id="mm"></span></time><p id="date"></p></section>
+    <section class="tile" id="pomo" aria-label="Pomodoro">
+      <header><span id="pphase"></span><span id="pdone"></span></header>
+      <div id="ptime" role="timer"></div>
+      <div id="pbar" aria-hidden="true"></div>
+      <div id="pbtns"></div>
+    </section>
+  </div>
+  <div class="col mid">
+    <section class="tile" id="search" role="search">
+      <button type="button" id="engine" aria-haspopup="menu" aria-expanded="false" title="Cambiar motor (Alt + flechas)"></button>
+      <input id="q" type="text" autocomplete="off" spellcheck="false" aria-label="Buscar o escribir una dirección" aria-controls="sug">
+      <div id="engines" role="menu" class="pop" hidden></div>
+      <div id="sug" role="listbox" aria-label="Favoritos que coinciden" class="pop" hidden></div>
+    </section>
+    <section class="tile" id="fav" aria-label="Favoritos">
+      <header><div id="groups"></div><button type="button" class="ib" id="favedit"></button></header>
+      <div id="favs"></div>
+    </section>
+  </div>
+  <div class="col side">
+    <section class="tile" id="weather" aria-label="Clima"></section>
+    <section class="tile" id="music" aria-label="Música"><div id="msrc" class="seg"></div><div id="player"></div></section>
+  </div>
+</main>
+<nav id="tray" aria-label="Página">
+  <button type="button" class="ib" id="bnext" title="Siguiente fondo" aria-label="Siguiente fondo"></button>
+  <button type="button" class="ib" id="bwall" title="Fondos" aria-label="Fondos"></button>
+  <button type="button" class="ib" id="brest" title="Salvapantallas" aria-label="Salvapantallas"></button>
+  <button type="button" class="ib" id="bset" title="Ajustes" aria-label="Ajustes"></button>
+</nav>
+<div id="rest" aria-hidden="true"><div class="big"><span id="rh"></span><span id="rm"></span></div><p id="rdate"></p><p id="rnow"></p></div>
+<dialog id="settings" aria-label="Ajustes"><div class="sheet"><nav id="tabs"></nav><div id="pane"></div></div></dialog>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" popover="manual"></div>
+</body>
+</html>

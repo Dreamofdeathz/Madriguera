@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Madriguera",
+  "version": "1.3.0",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApI6Dd5AucW1gSAwzj1GmGR8ywz1vb7+5HLv4i9tnPxwAx2vKE+xtWDqpqVL8uSe6aBuyVoUYkzMFzkBC0Z6DlXlLYYNytyIJ0Q3MulqW2DwYxC9Dn2OUxwhUcQPDEwhVDapoRBEiG8pHIm0mQill5G8wSXw9JKL/ynTk5YaPhvPvtKKQMr095zcySA6c40QT/Ki1KRDcSADjCX5F85bhCVDUDAXDTPaox5LDg4cTk6BFtHRLqw9HU/FnGuWmQW1u4BEJ+Lq9xH13PVHSzueLdceoyS0bbOcJ/nPzth/UVfIt7RhAlfq0G+t9oc1s57oDxN50JcvNZg5DWVDJXVScGwIDAQAB",
+  "minimum_chrome_version": "116",
+  "chrome_url_overrides": { "newtab": "newtab.html" },
+  "background": { "service_worker": "sw.js", "type": "module" },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["bookmarks", "favicon", "storage", "unlimitedStorage", "offscreen", "alarms", "notifications", "scripting"],
+  "optional_host_permissions": ["https://music.youtube.com/*"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src https://api.open-meteo.com; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'"
+  }
+}
